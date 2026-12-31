@@ -23,15 +23,6 @@
 - Windows SmartScreen 可能拦截未签名程序，需点击“仍要运行”。
 - 本仓库**不包含游戏本体或汉化后的 pck 文件**，汉化资源随发布版 exe 一起提供。
 
-## 从源码构建
-
-```
-pip install pyinstaller
-pyinstaller --onefile --windowed --name "SP汉化工具" --icon icon/app.ico --add-data "payload/Standard_Procedures.pck;payload" zh_installer.py
-```
-
-构建前需把汉化后的 `Standard_Procedures.pck` 放到 `payload/` 目录。
-
 ## 文件说明
 
 - `zh_installer.py`：图形界面安装器主程序。
